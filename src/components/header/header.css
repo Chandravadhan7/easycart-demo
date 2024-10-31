@@ -1,0 +1,22 @@
+.com{
+    display: flex;
+}
+.heading{
+    padding: 0.5rem 0.5rem;
+    width: 30%;
+}
+.contents{
+    align-items: center;
+    display: flex;
+}
+.contents-li{
+    padding: 2rem 2rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: large;
+}
+.contents-li a{
+    text-decoration: none;   
+}
+.contents-li a:hover{
+    color: rgb(155, 22, 22);
+}

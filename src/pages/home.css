@@ -1,0 +1,13 @@
+.cards{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    min-height: 80vh; 
+    max-width: 1200px;
+    margin: 0 auto; 
+    padding: 12px; 
+}
+.productitem {
+    flex: 0 1 calc(25% - 16px); 
+    margin-bottom: 16px; 
+}
