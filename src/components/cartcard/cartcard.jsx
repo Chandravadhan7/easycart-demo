@@ -1,6 +1,7 @@
 import { useDispatch } from "react-redux"
 import "./cartcard.css"
 import { removeFromCart } from "../../store/slices/cartslice";
+import Quantity from "../quantity/quantity";
 export default function CartCard({cartitem}){
   let dispatch = useDispatch();
   function handleRemoveFromCart(){
@@ -14,6 +15,7 @@ export default function CartCard({cartitem}){
          <div className="head1">
          <button onClick={handleRemoveFromCart} className="btn2">X</button>
            <h4>{cartitem?.title}</h4>
+           <Quantity cartitem={cartitem} />
            <p>${cartitem?.price}</p>
          </div>
          
