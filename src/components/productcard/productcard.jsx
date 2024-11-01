@@ -1,5 +1,11 @@
+import { useDispatch } from "react-redux"
 import "./productcard.css"
+import { addToCart } from "../../store/slices/cartslice";
 export default function ProductCard({product}){
+    let dispatch = useDispatch();
+    function handleAddToCart(){
+        dispatch(addToCart(product));
+    }
     return(
         <div className="card">
             <div className="img-container">
@@ -9,7 +15,7 @@ export default function ProductCard({product}){
                 <h3 className="title">{product?.title}</h3>
             </div>
             <div>
-                <button className="btn">Add To Cart</button>
+                <button onClick={handleAddToCart} className="btn">Add To Cart</button>
             </div>
         </div>
     )
