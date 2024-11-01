@@ -14,11 +14,9 @@
 }
 .cart-page1{
     width: 50%;
-    border: 2px solid black;
     display: flex;
     flex-direction: column;
 }
 .cart-page2{
     width:20%;
-    border: 2px solid black;
 }

@@ -1,11 +1,17 @@
-import { useDispatch } from "react-redux"
+import { useDispatch, useSelector } from "react-redux"
 import "./productcard.css"
 import { addToCart } from "../../store/slices/cartslice";
+import { useNavigate } from "react-router-dom";
 export default function ProductCard({product}){
+    let navigate = useNavigate();
     let dispatch = useDispatch();
+    let cart = useSelector((state) => {
+        return state.cart;
+    })
     function handleAddToCart(){
         dispatch(addToCart(product));
     }
+    
     return(
         <div className="card">
             <div className="img-container">
@@ -15,7 +21,13 @@ export default function ProductCard({product}){
                 <h3 className="title">{product?.title}</h3>
             </div>
             <div>
-                <button onClick={handleAddToCart} className="btn">Add To Cart</button>
+                <button onClick={() => {
+                        cart.some(item => item.id === product.id)
+                            ? navigate("/cart")
+                            : handleAddToCart();
+                    }} className="btn">
+                   { cart.some(item=> item.id === product.id)? 'Go To Cart':'Add To Cart'}   
+                </button>
             </div>
         </div>
     )
