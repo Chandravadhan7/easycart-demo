@@ -1,0 +1,24 @@
+.btn1{
+    padding: 0.5rem 1rem;
+    background-color: yellow;
+    border: 2px solid yellow;
+    border-radius: 0.5rem;
+    color: black;
+    font-size: 1rem;
+}
+.cart-page{
+    display: flex;
+    width:100%;
+    height: 100rem;
+    justify-content: center;
+}
+.cart-page1{
+    width: 50%;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+}
+.cart-page2{
+    width:20%;
+    border: 2px solid black;
+}
