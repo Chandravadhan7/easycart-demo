@@ -2,30 +2,39 @@
     display: flex;
     width: 80%;
     align-items: center;
-    padding: 16px;
+    padding: 0 0 0.5rem 0.8rem;
     height: 200px; 
     margin-top: 1rem; 
-    margin-left: 20px;
     transition: transform 0.2s; 
     border: 1px solid rgb(139, 138, 138);
+    position: relative;
 }
 .image-cont{
     overflow: hidden;
     height: 180px;
-    width: 200px;
+    width: 38%;
 }
 .imag-sizing{
-    width: 100%; 
+    width: 90%; 
     height: 100%; 
     object-fit: cover;
 }
 .head1{
-    width: 100%;
-    align-items: start;
+    width: 60%;
+    position: absolute;
+    padding: 16px;
+    top :0;
+    right: 0;
+
 }
 .btn2{
-    padding: 0.5rem 1rem;
-    background-color: red;
-    border-radius: 0.5rem;
-    border: 2px solid red;
+    position: absolute;
+    top: 0; /* Aligns the button to the top of .head1 */
+    right: 0; /* Aligns the button to the right of .head1 */
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 8px;
+    border-radius: 4px;
+    cursor: pointer;
 }

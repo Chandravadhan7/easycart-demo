@@ -9,7 +9,7 @@
 .cart-page{
     display: flex;
     width:100%;
-    height: 100rem;
+    height: auto;
     justify-content: center;
 }
 .cart-page1{
@@ -19,4 +19,5 @@
 }
 .cart-page2{
     width:20%;
+    border: 2px solid gray;
 }

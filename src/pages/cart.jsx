@@ -29,7 +29,8 @@ export default function Cart(){
          <div className="cart-page2">
             <h3>Cart summary</h3>
             <h4>Total items:{cart.length}</h4>
-            <h4>Total amount:{totalCart}</h4>
+            <h4>Total amount: {totalCart}</h4>
+            <button className="btn1">Place an Order</button>
          </div>
          </div>
      )
