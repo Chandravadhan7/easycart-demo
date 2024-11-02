@@ -2,6 +2,7 @@ import { useDispatch, useSelector } from "react-redux"
 import "./productcard.css"
 import { addToCart } from "../../store/slices/cartslice";
 import { useNavigate } from "react-router-dom";
+import Rating from "../rating/rating";
 export default function ProductCard({product}){
     let navigate = useNavigate();
     let dispatch = useDispatch();
@@ -19,7 +20,9 @@ export default function ProductCard({product}){
             </div>
             <div>
                 <h3 className="title">{product?.title}</h3>
+                <Rating rating={product.rating.rate} maxRating={5} size={1} />
             </div>
+            
             <div>
                 <button onClick={() => {
                         cart.some(item => item.id === product.id)
