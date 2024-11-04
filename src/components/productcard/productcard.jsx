@@ -19,7 +19,7 @@ export default function ProductCard({product}){
             <img src={product?.image} alt={product?.item} className="product-image"/>
             </div>
             <div>
-                <h3 className="title">{product?.title}</h3>
+                <h4 className="title">{product?.title}</h4>
                 <Rating rating={product.rating.rate} maxRating={5} size={1} />
             </div>
             

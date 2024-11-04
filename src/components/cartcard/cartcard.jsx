@@ -3,6 +3,8 @@ import "./cartcard.css"
 import { removeFromCart } from "../../store/slices/cartslice";
 import Quantity from "../quantity/quantity";
 import Rating from "../rating/rating";
+import Icon from "@mdi/react";
+import { mdiStar} from "@mdi/js";
 export default function CartCard({cartitem}){
   let dispatch = useDispatch();
   function handleRemoveFromCart(){
@@ -13,11 +15,16 @@ export default function CartCard({cartitem}){
          <div className="image-cont">
            <img src={cartitem?.image} alt={cartitem?.title} className="imag-sizing"/>
          </div>
+         <div className="rate">
+         <span className="rating1">{cartitem.rating.rate}</span>
+          <span><Icon className="classN"  path={mdiStar} size= {0.8} /></span>
+          <span className="count">|{cartitem.rating.count} Ratings</span>
+          </div>
          <div className="head1">
          <button onClick={handleRemoveFromCart} className="btn2">X</button>
            <h4>{cartitem?.title}</h4>
            <Quantity cartitem={cartitem} />
-           <Rating rating={cartitem.rating.rate} maxRating={5} size={1}/>
+           
            <p>${cartitem?.price}</p>
          </div>
          

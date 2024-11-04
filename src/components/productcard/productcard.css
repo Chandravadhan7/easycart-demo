@@ -30,6 +30,8 @@
     white-space: nowrap;
     text-overflow: ellipsis;
     width: 160px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: gray;
 }
 .btn{
     background-color: palevioletred;
