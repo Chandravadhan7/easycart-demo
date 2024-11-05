@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { useState } from "react"
 import ProductCard from "../components/productcard/productcard";
 import "./home.css"
+import {Link} from "react-router-dom"
 export default function Home(){
     let [product,setProduct] = useState([]);
     useEffect(function(){
@@ -18,7 +19,7 @@ export default function Home(){
             {product.map((items) =>{
                 return( 
                 <div className="productitem">
-                <ProductCard product={items}/>
+                <Link to= {`/product/${items.id}`} style={{textDecoration:"none"}}><ProductCard product={items}/></Link>
                 </div>)
                 
             })}

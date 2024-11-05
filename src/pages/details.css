@@ -1,0 +1,84 @@
+body{
+    height: 100vh;
+}
+.dtls{
+    display: flex;
+    height:100vh;
+}
+@media screen and (max-width: 768px) {
+    .dtls{
+        flex-direction: column;
+    }
+}
+.s1{
+    width:50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+.s2{
+    width: 50%;
+    height: 92.5%;
+    display: flex;
+    border-left: 1px solid gray;
+    flex-direction: column;
+    padding: 2rem 2rem;
+    gap:1.5rem;
+}
+.imconta{
+    height:60%;
+    display: flex;
+    border: 1px solid rgb(225, 224, 224);
+    padding-top: 4rem;
+}
+.imconta img{
+    width:100%;
+    height:100%;
+}
+.rating2{
+    display: flex;
+    gap:0.3rem;
+    border: 1px solid rgb(219, 217, 217);
+    width:23%;
+    justify-content: center;
+    font-family:'Times New Roman', Times, serif;
+}
+.ctry{
+   display: flex;
+   align-items: start;
+   text-transform: capitalize;
+   font-weight: bold;
+   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-size: 2rem;
+}
+.ttl{
+    display: flex;
+   align-items: start;
+   text-transform: capitalize;
+   font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   color: gray;
+}
+.money{
+    display: flex;
+    align-items: start;
+    font-size: xxx-large;
+}
+.btn{
+    background-color: palevioletred;
+    padding: 0.5rem 1rem;
+    color: azure;
+    border-radius: 0.3rem;
+    border: 2px solid palevioletred;
+    width:50%;
+    display: flex;
+    align-items: start;
+    font-size: 1.8rem;
+    justify-content: center;
+}
+.tax{
+    color: rgb(3, 166, 3);
+    display: flex;
+    align-items: start;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
