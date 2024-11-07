@@ -6,10 +6,12 @@ import { mdiStar} from "@mdi/js";
 import "./details.css"
 import { useDispatch, useSelector } from "react-redux";
 import { addToCart } from "../store/slices/cartslice";
+import { addToWishlist, removeFromWishList } from "../store/slices/wishlistSlice";
 
 export default function Details(){
     let [productDetails,setProductDetails] = useState(null);
     let cart = useSelector((state) => {return state.cart});
+    let wishlist = useSelector((state) =>{return state.wishlist});
     const param = useParams();
     console.log(param.id);
     useEffect(() => {
@@ -28,7 +30,13 @@ export default function Details(){
     let navigate = useNavigate();
     let dispatch = useDispatch();
     function handleAddToCart(){
-       dispatch( addToCart(productDetails));
+       dispatch(addToCart(productDetails));
+    }
+    function handleAddToWishlist(){
+        dispatch(addToWishlist(productDetails));
+    }
+    function handleRemoveFromWishlist(){
+        dispatch(removeFromWishList(productDetails.id));
     }
     if (!productDetails) {
         return <div>Loading...</div>;
@@ -55,6 +63,8 @@ export default function Details(){
                 <button onClick={() =>{cart.some(item => item.id === productDetails.id) ? navigate('/cart'):handleAddToCart()}} className="btn">
                     {cart.some(item => item.id === productDetails.id)?'Go To Cart':'Add To Cart'}
                 </button>
+                <button onClick={() =>{wishlist.some(item => item.id === productDetails.id)?handleRemoveFromWishlist():handleAddToWishlist()}}>
+                    {wishlist.some(item => item.id === productDetails.id)?'Remove From Wishlist':'Add To wishlist'}</button>
             </div>
             </div>
         </div>
