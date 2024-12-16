@@ -59,12 +59,12 @@ export default function Details(){
              </div>
              <div className="money">₹{productDetails?.price}</div>
              <div className="tax">inclusive of all taxes</div>
-             <div>
+             <div className="butns">
                 <button onClick={() =>{cart.some(item => item.id === productDetails.id) ? navigate('/cart'):handleAddToCart()}} className="btn">
                     {cart.some(item => item.id === productDetails.id)?'Go To Cart':'Add To Cart'}
                 </button>
-                <button onClick={() =>{wishlist.some(item => item.id === productDetails.id)?handleRemoveFromWishlist():handleAddToWishlist()}}>
-                    {wishlist.some(item => item.id === productDetails.id)?'Remove From Wishlist':'Add To wishlist'}</button>
+                <button onClick={() =>{wishlist.some(item => item.id === productDetails.id)?handleRemoveFromWishlist():handleAddToWishlist()}} className="btn123">
+                    {wishlist.some(item => item.id === productDetails.id)?'Wishlisted':'wishlist'}</button>
             </div>
             </div>
         </div>

@@ -11,9 +11,8 @@ export default function Cart(){
     console.log(cart,totalCart);
     
     useEffect(() => {
-        // Calculate the total amount considering item prices and their quantities
         const total = cart.reduce((acc, item) => {
-            return acc + item.price * item.quantity; // Multiply price by quantity
+            return acc + item.price * item.quantity; 
         }, 0);
         setTotalCart(total);
     }, [cart]);

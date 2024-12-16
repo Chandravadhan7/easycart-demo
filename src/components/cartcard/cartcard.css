@@ -1,52 +1,51 @@
-.cart-card{
-    display: flex;
-    width: 80%;
-    align-items: center;
-    padding: 0 0 0.5rem 0.8rem;
-    height: 200px; 
-    margin-top: 1rem; 
-    transition: transform 0.2s; 
-    border: 1.5px solid rgb(139, 138, 138);
-    position: relative;
+.cart-card {
+  display: flex;
+  width: 80%;
+  align-items: center;
+  padding: 0 0 0.5rem 0.8rem;
+  height: 200px;
+  margin-top: 1rem;
+  transition: transform 0.2s;
+  border: 1.5px solid rgb(139, 138, 138);
+  position: relative;
 }
-.image-cont{
-    overflow: hidden;
-    height: 180px;
-    width: 38%;
+.image-cont {
+  overflow: hidden;
+  height: 180px;
+  width: 38%;
 }
-.imag-sizing{
-    width: 90%; 
-    height: 100%; 
-    object-fit: cover;
+.imag-sizing {
+  width: 90%;
+  height: 100%;
+  object-fit: cover;
 }
-.head1{
-    width: 60%;
-    position: absolute;
-    padding: 16px;
-    top :0;
-    right: 0;
-
+.head1 {
+  width: 60%;
+  position: absolute;
+  padding: 16px;
+  top: 0;
+  right: 0;
 }
-.btn2{
-    position: absolute;
-    top: 0; /* Aligns the button to the top of .head1 */
-    right: 0; /* Aligns the button to the right of .head1 */
-    background-color: white;
-    color: black;
-    border: none;
-    padding: 8px;
-    border-radius: 4px;
-    cursor: pointer;
+.btn2 {
+  position: absolute;
+  top: 0; /* Aligns the button to the top of .head1 */
+  right: 0; /* Aligns the button to the right of .head1 */
+  background-color: white;
+  color: black;
+  border: none;
+  padding: 8px;
+  border-radius: 4px;
+  cursor: pointer;
 }
-.classN{
-    color: rgb(9, 168, 25);
+.classN {
+  color: rgb(9, 168, 25);
 }
-.rate{
-    border: 0.5px solid rgb(163, 163, 163); 
-    padding: 0.15rem 0.2rem;
-    color: rgb(163, 163, 163);
+.rate {
+  border: 0.5px solid rgb(163, 163, 163);
+  padding: 0.15rem 0.2rem;
+  color: rgb(163, 163, 163);
 }
-.rating1{
-    font-weight: bold;
-    color: black;
+.rating1 {
+  font-weight: bold;
+  color: black;
 }
